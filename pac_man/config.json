@@ -1,19 +1,24 @@
-{"highscore_filename": "highscore.txt", 
-"levels": [{"width": 21, "height": 22}, 
-{"width": 22,"height": 18}, 
-{"width": 14,"height": 21}, 
-{"width": 27,"height": 29}, 
-{"width": 18,"height": 16},
- {"width": 20, "height": 27},
-  {"width": 13,"height": 14}, 
-  {"width": 10, "height": 19}, 
-  {"width": 26, "height": 13}, 
-  {"width": 29, "height": 12},
-{"width": 2000000000, "height": 1000,"gg":"jdj"}],
-   "lives": 3, 
-   "pacgum": 42, 
+{
+"highscore_filename": , 
+"levels": [
+  {"wid1th":   , "height": 22}, 
+  {"width": 22,"height": 18}, 
+  {"width": 14,"height": 21}, 
+  {"width": 27,"height": 29}, 
+  {"width": 18,"height": 16},
+  {"width": 20, "height": 27},
+    {"width": 13,"height": 14}, 
+    {"width": 10, "height": 19}, 
+    {"width": 26, "height": 13}, 
+    {"width": 29, "height": 12},
+{"width": 2000000000, "height": 1000,"gg":"jdj"}
+    ],
+   "lives" : ,
+   "pacgum": , 
    "points_per_pacgum": 10, 
    "points_per_super_pacgum": 50, 
    "points_per_ghost": 200, 
    "seed": 42, 
-   "level_max_time": 90}
+   "level_max_time": 90
+  
+  }

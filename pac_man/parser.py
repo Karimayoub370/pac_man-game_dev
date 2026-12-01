@@ -2,13 +2,16 @@ import sys
 import random
 from typing import Any
 import json
-
+import re
 
 class Parser:
     def __init__(self, path_file: str) -> None:
         self.path_file = path_file
 
     def remove_commentaires(self) -> str:
+        """
+        remove commentaires and replace missing key with null value
+        """
         try:
             res: str = ""
             with open(self.path_file, encoding="utf-8") as f:
@@ -16,12 +19,16 @@ class Parser:
                     line = line.strip()
                     if line == "" or line.startswith("#") or line.startswith("//"):
                         continue
+                    line = re.sub(r'("[^"]+"\s*:\s*)(?=,|})',r'\1"null"',line)
                     res += line + "\n"
             return res
         except Exception as e:
             print(e, file=sys.stderr)
 
     def json_transform(self, data: str) -> dict[Any:Any]:
+        """
+        we load json file
+        """
         try:
             res = json.loads(data)
 
@@ -34,6 +41,9 @@ class Parser:
         return res
 
     def keys_match(self, data: dict[Any:Any]) -> dict[str:Any]:
+        """
+        matching keys and print errors and return default and change the values valid
+        """
         res: dict[str:Any] = {
             "highscore_filename": "highscore.txt",
             "levels": [
